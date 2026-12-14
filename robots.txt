@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/pixvent-event-photo-sharing-software-with-qr-code-upload-php-script/sitemap.xml
